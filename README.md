@@ -13,6 +13,10 @@ I'm a Software Engineering student in Kuching. I program, design and draw games.
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/javascript-dark.svg"><img src="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/javascript-light.svg" alt="JavaScript"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/react-dark.svg"><img src="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/react-light.svg" alt="React"></picture>
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/sql-dark.svg"><img src="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/sql-light.svg" alt="SQL"></picture>
+<br>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/clip-studio-paint-dark.svg"><img src="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/clip-studio-paint-light.svg" alt="Clip Studio Paint"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/aseprite-dark.svg"><img src="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/aseprite-light.svg" alt="Aseprite"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/figma-dark.svg"><img src="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/figma-light.svg" alt="Figma"></picture>
 </p>
 
-[itch.io](https://akane13.itch.io/)
+<a href="https://akane13.itch.io/"><img src="https://raw.githubusercontent.com/Akane13/Akane13/main/itch.svg" alt="My games on itch.io"></a>
