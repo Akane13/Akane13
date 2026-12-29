@@ -5,4 +5,4 @@
 
 I'm a Software Engineering student in Kuching. I program, design and draw games.
 
-[itch.io](https://akane13.itch.io/) · [YouTube](https://www.youtube.com/@akane2613)
+[itch.io](https://akane13.itch.io/)
