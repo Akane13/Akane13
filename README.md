@@ -5,4 +5,14 @@
 
 I'm a Software Engineering student in Kuching. I program, design and draw games.
 
+<p>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/unity-dark.svg"><img src="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/unity-light.svg" alt="Unity"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/godot-dark.svg"><img src="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/godot-light.svg" alt="Godot"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/csharp-dark.svg"><img src="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/csharp-light.svg" alt="C#"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/gdscript-dark.svg"><img src="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/gdscript-light.svg" alt="GDScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/javascript-dark.svg"><img src="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/javascript-light.svg" alt="JavaScript"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/react-dark.svg"><img src="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/react-light.svg" alt="React"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/sql-dark.svg"><img src="https://raw.githubusercontent.com/Akane13/Akane13/main/tags/sql-light.svg" alt="SQL"></picture>
+</p>
+
 [itch.io](https://akane13.itch.io/)
